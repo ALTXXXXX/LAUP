@@ -1,0 +1,13 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: lapu-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/lapu?useUnicode=true&characterEncoding=utf8mb4&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.lapu.entity
